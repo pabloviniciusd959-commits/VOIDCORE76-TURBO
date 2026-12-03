@@ -1,0 +1,8 @@
+{
+  "name": "VOIDCORE SENSI",
+  "description": "VOIDCORE TURBO - Extreme Gaming & Network Engine para Free Fire. Sistema completo de Calibração, Monitoramento de Rede, Ping contínuo, Diagnóstico de Estabilidade, Central 120 FPS e Painel Flutuante com Voz do Ultron.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
